@@ -1,78 +1,49 @@
 # Hi, I'm Mohamed Samy
 
-<div align="right">  
-  <a href="https://your-donation-link.com">  
-    <img src="https://img.shields.io/badge/$-support-ff69b4.svg?style=flat" alt="Donate" />  
-  </a>  
-</div>  
+**Penetration Tester · CTF Player & Bug Bounty**
 
-<p align="center">  
-  <a href="https://x.com/mohamed85128610?s=21&t=jpCNxvESTW5vVMwWMixhLA" target="_blank">  
-    <img src="https://img.shields.io/badge/Twitter-000000?logo=twitter&logoColor=white&style=flat" alt="Twitter" />  
-  </a>  
-  &nbsp;&nbsp;  
-  <a href="https://www.linkedin.com/in/mohamed-samy-80307b288" target="_blank">  
-    <img src="https://img.shields.io/badge/LinkedIn-000000?logo=linkedin&logoColor=white&style=flat" alt="LinkedIn" />  
-  </a>  
-  &nbsp;&nbsp;  
-  <a href="https://instagram.com/Mohamed74_32" target="_blank">  
-    <img src="https://img.shields.io/badge/Instagram-000000?logo=instagram&logoColor=white&style=flat" alt="Instagram" />  
-  </a>  
-  &nbsp;&nbsp;  
-  <a href="https://www.facebook.com/share/1D2vmKRscy/?mibextid=wwXIfr" target="_blank">  
-    <img src="https://img.shields.io/badge/Facebook-000000?logo=facebook&logoColor=white&style=flat" alt="Facebook" />  
-  </a>  
-  &nbsp;&nbsp;  
-  <a href="mailto:mohamedsamy788994@gmail.com" target="_blank">  
-    <img src="https://img.shields.io/badge/Email-000000?logo=gmail&logoColor=white&style=flat" alt="Email" />  
-  </a>  
-</p>  
+I test web applications and networks for security weaknesses, then write up what I find so it can actually be fixed.
+
+[Portfolio](https://mohamedsamy-portfolio.vercel.app) · [Medium](https://medium.com/@mohamedsamy788994) · [TryHackMe](https://tryhackme.com/p/0xScorpioN) · [PortSwigger](https://portswigger.net/web-security)
 
 ---
 
-Penetration Tester with strong passion for cybersecurity and a solid foundation in ethical hacking. Experienced with penetration testing methodologies, vulnerability assessment, and exploiting network and web application vulnerabilities. Hands-on experience working on real-world domains and reporting security issues. CTF player and active learner on PortSwigger labs. Strong communication skills and a collaborative team player.
+### About
 
+I'm a penetration tester with a strong foundation in ethical hacking and vulnerability assessment. I've identified and reported security issues in web applications and networks through real-world engagements, and I keep sharp by playing CTFs and working through PortSwigger labs. Day to day I also run production Linux and Windows servers, which is where I learned how the systems I test are actually built and broken.
 
-I've trained and interned at:
+### Highlights
 
-- 🏢 **NovaDeV**  
-- 🚀 **Sprint and Makersoft**  
-- 🏛 **NTI (National Telecommunication Institute)**  
+- **10+** vulnerabilities reported across **2** real-world domains assessed
+- **137 of 279** PortSwigger Web Security Academy labs solved
+- **Top 4%** on TryHackMe (Silver league)
+- CTF write-ups for PatriotCTF 2025 web challenges: Trust Fall, Trust Vault, Connection Tester
+
+### Experience
+
+**Linux System Administrator** · ISTQ · Mar 2026 – Present
+- Installed, configured, and maintained Linux (Ubuntu, CentOS) and Windows servers in production environments.
+- Managed server hardware remotely using iLO, DRAC, IPMI, and XCC.
+- Monitored system and hardware health, including CPU, storage, RAID, power, and network performance.
+- Managed Linux users, permissions, SSH access, and sudo privileges.
+
+**Penetration Testing Intern** · Nova Development Company · July 2025
+- Worked on two real-world domains during the internship, one based in the USA and another in Saudi Arabia, identifying and reporting more than 10 security vulnerabilities.
+
+**Technical Support Specialist** · WE · May 2025 – Mar 2026
+
+### Tools I use
+
+Burp Suite · Nmap · Metasploit · OWASP ZAP · Wireshark · Gobuster · Dirsearch · Git
+
+### Skills
+
+Penetration testing · Ethical hacking · Vulnerability assessment · OWASP Top 10 · Linux · Windows Server · Python · C++ · HTML / CSS / JavaScript
+
+### Certifications & courses
+
+CCNA · MCSA · CNSP (The SecOps Group) · Ethical Hacking (Mahara Tech) · Penetration Tester Training (Instant Software Solutions) · Red Hat System Administration I (Mahara Tech)
 
 ---
 
-### 🧰 Tools & Skills  
-- Wireshark, Nmap, Metasploit, Burp Suite, Empire  
-- Python & Bash scripting for automation  
-- Social Engineering & Phishing Frameworks  
-- Network and Wireless Penetration Testing  
-- Vulnerability Assessment & Exploit Development  
-
----
-
-### 🧠 TECHNICAL SKILLS
-- **Cybersecurity:** Penetration testing, Ethical Hacking  
-- **Programming Languages:** Python, C++  
-- **Operating Systems:** Windows, Linux  
-- **Version Control:** Git  
-- **Web Technologies:** HTML, CSS, JavaScript  
-- **Software & Tools:** Wireshark, Metasploit, Burp Suite
-
----
-
-### 🔎 Interests & Focus  
-- Red Team Operations  
-- Web, Network, and Wireless Penetration Testing  
-- Social Engineering Attacks  
-- Capture The Flag (CTF) Competitions  
-- Certifications: OSCP, CRTP (in progress)  
-
----
-
-### 📚 Recommended Resources  
-- [🔓 OWASP Top 10 Web Vulnerabilities](https://owasp.org/www-project-top-ten/)  
-- [🎯 OSINT for Bug Bounty Hunters](https://learn.suvendudash.com/osint-for-bug-bounty-hunters/)  
-
-
-
-
+📫 **mohamedsamy788994@gmail.com**
