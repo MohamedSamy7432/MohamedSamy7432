@@ -14,7 +14,7 @@ I'm a penetration tester with a strong foundation in ethical hacking and vulnera
 
 ### Highlights
 
-- **10+** vulnerabilities reported across **2** real-world domains assessed
+- **10+** vulnerabilities reported across **4** real-world domains assessed
 - **137 of 279** PortSwigger Web Security Academy labs solved
 - **Top 4%** on TryHackMe (Silver league)
 - CTF write-ups for PatriotCTF 2025 web challenges: Trust Fall, Trust Vault, Connection Tester
