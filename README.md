@@ -20,6 +20,9 @@ NovaDev (penetration testing internship, July 2025), Sprint, Makersoft, and the 
 **CTF write-ups** - PatriotCTF 2025 web challenges: an authorization misconfiguration leading to IDOR, SQL injection chained into Jinja2 SSTI and command execution, and a SQLi login bypass chained into command injection.
 [github.com/MohamedSamy7432/ctf-writeups](https://github.com/MohamedSamy7432/ctf-writeups)
 
+**reconkit** - a small Python tool that takes a domain and returns subdomains, live hosts, open ports and page titles in one summary.
+[github.com/MohamedSamy7432/reconkit](https://github.com/MohamedSamy7432/reconkit)
+
 ## Practice
 
 - PortSwigger Web Security Academy: 137 of 279 labs solved (Apprentice 55/64, Practitioner 75/175, Expert 7/40)
